@@ -41,7 +41,7 @@ My portfolio brings together practical management documents, process improvement
 
 I am interested in roles in project management, PMO, business analysis, business operations, banking operations, process improvement and digital transformation.
 
-If you would like to discuss a portfolio project or a professional opportunity, please connect with me on [LinkedIn](https://www.linkedin.com/in/mashajunuz/).
+If you would like to discuss a portfolio project or a professional opportunity, please connect with me directly via email masha.junuz@gmail.com, or through [LinkedIn](https://www.linkedin.com/in/mashajunuz/).
 
 ---
 
